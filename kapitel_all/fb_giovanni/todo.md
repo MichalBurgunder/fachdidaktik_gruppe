@@ -2,9 +2,9 @@ ToDo
 
 - FBs bearbeiten
 	- 1
-	- 2.1
+	- 2.1 (Ludovic)
 	- 2.2
-	- 2.3
+	- 2.3 (Ludovic)
 	- 2.4
 - NEW: Mindmap mit Begriffe (cf Punkt 2)
 - NEW: Vorwissen diskutieren (cf Punkt 2)
