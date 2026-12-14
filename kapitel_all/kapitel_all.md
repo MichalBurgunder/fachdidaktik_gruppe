@@ -60,8 +60,6 @@ Operationalisierte Lernziele werden am Anfang von jedem Kapitel angegeben.
 
 ### Einführung
 
-Bevor wir ins Thema einsteigen, hören wir uns **UVB-76** an.
-
 Der russische Radiosender UVB-76, oft «The Buzzer» genannt, ist eine geheimnisvolle Station, die seit Ende der 1970er-Jahre auf der Frequenz 4625 kHz sendet. Meist ist ein gleichmässiges Brummgeräusch zu hören. Nur selten wird es von russischen Sprachmeldungen mit Zahlen und codierten Wörtern unterbrochen. Viele vermuten eine Verbindung zum russischen Militär, etwa für die militärische Kommunikation oder ein Überwachungssystem. Die genaue Funktion wurde jedoch nie offiziell bestätigt. Deshalb gibt es zahlreiche Theorien darüber.
 
 https://www.youtube.com/watch?v=ZAOVHbXdDoU
