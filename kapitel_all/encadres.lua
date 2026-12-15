@@ -70,6 +70,18 @@ function Meta(meta)
 \tcbset{before skip=12pt,after skip=12pt,left=10pt,right=10pt,top=8pt,bottom=8pt,before upper={\setlength{\parskip}{0.8em}}}
 \newtcolorbox{exercice}{colback=blue!5,colframe=blue!50!black,breakable}
 \newtcolorbox{solution}{colback=green!5,colframe=green!50!black,breakable}
+\tcolorboxenvironment{quote}{
+  enhanced,
+  breakable,
+  colback=gray!5,
+  frame hidden,
+  borderline west={2pt}{0pt}{blue!60!black},
+  sharp corners,
+  left=10pt,
+  right=10pt,
+  top=8pt,
+  bottom=8pt
+}
 ]])
   })
   meta['header-includes'] = includes
@@ -89,3 +101,23 @@ function Figure(el)
   blocks:insert(pandoc.RawBlock('latex', '\\end{center}'))
   return blocks
 end
+
+function include_file(el)
+  if not el.classes:includes("include") then
+    return nil
+  end
+
+  local path = el.attributes.file
+  local file = assert(io.open(path, "r"))
+  local content = file:read("*a")
+  file:close()
+
+  return pandoc.read(content, "markdown").blocks
+end
+
+return {
+  { Div = include_file },
+  { Div = Div, Table = Table, Meta = Meta, Figure = Figure }
+}
+
+
